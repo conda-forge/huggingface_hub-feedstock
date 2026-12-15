@@ -12,7 +12,7 @@ source:
   sha256: b26eb4d291078cb7dfa29f7673e58c9656e2f6cdefb6af7ea409b2e372e52e4c
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   python:
@@ -31,7 +31,7 @@ requirements:
     - click >=8.4.2,<9.0.0
     - filelock >=3.10.0
     - fsspec >=2023.5.0
-    - hf-xet >=1.6.0,<2.0.0
+    - hf-xet >=1.8.0,<2.0.0
     - packaging >=20.9
     - pyyaml >=5.1
     - tqdm >=4.42.1
